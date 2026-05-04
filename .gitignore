@@ -1,0 +1,36 @@
+# Dataset (too large / not to be committed)
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# HuggingFace / torch model cache
+*.bin
+*.pt
+*.pth
+.cache/
+
+# Logs
+*.log
+
+# Keep outputs folder structure but allow PNGs and CSV to be committed
+# (remove the lines below if you don't want outputs in the repo)
+# outputs/*.png
+# outputs/*.csv
